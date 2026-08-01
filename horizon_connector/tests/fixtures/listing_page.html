@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>All Evidence | Post Office Horizon IT Inquiry</title></head>
+<body>
+<nav class="breadcrumb"><a href="/">Home</a> <a href="/evidence">Evidence</a> All Evidence</nav>
+<h1>All Evidence</h1>
+<p>This page lists all evidence published by the Inquiry.</p>
+
+<form class="views-exposed-form bef-exposed-form"
+      data-drupal-selector="views-exposed-form-evidence-all-evidence"
+      action="/evidence/all-evidence" method="get"
+      id="views-exposed-form-evidence-all-evidence" accept-charset="UTF-8">
+  <div class="form-item form-item-search js-form-item">
+    <label for="edit-search-api-fulltext">Search evidence</label>
+    <input type="text" id="edit-search-api-fulltext" name="search_api_fulltext" value="" size="30" class="form-text">
+  </div>
+  <div class="form-item js-form-item">
+    <label for="edit-uploaded-since">Evidence uploaded since</label>
+    <input type="date" id="edit-uploaded-since" name="uploaded_since" value="" class="form-date">
+  </div>
+  <div class="form-item js-form-item">
+    <label for="edit-evidence-type">Evidence type</label>
+    <select id="edit-evidence-type" name="field_evidence_type_target_id" class="form-select">
+      <option value="All" selected="selected">- Any -</option>
+      <option value="12">Witness Statement</option>
+      <option value="13">Document</option>
+      <option value="14">Transcript</option>
+    </select>
+  </div>
+  <div class="form-item js-form-item">
+    <label for="edit-witness">Witness</label>
+    <select id="edit-witness" name="field_witness_target_id" class="form-select">
+      <option value="All" selected="selected">- Any -</option>
+      <option value="88">Alan Bates</option>
+      <option value="91">Paula Vennells</option>
+    </select>
+  </div>
+  <div class="form-item js-form-item">
+    <label for="edit-evidence-category">Evidence category</label>
+    <select id="edit-evidence-category" name="field_evidence_category_target_id" class="form-select">
+      <option value="All" selected="selected">- Any -</option>
+      <option value="21">Correspondence</option>
+      <option value="22">Board Papers</option>
+    </select>
+  </div>
+  <div class="form-item js-form-item">
+    <label for="edit-phase">Phase</label>
+    <select id="edit-phase" name="field_phase_target_id" class="form-select">
+      <option value="All" selected="selected">- Any -</option>
+      <option value="30">Opening Statements</option>
+      <option value="31">Closing Statements</option>
+      <option value="32">Phase 1 Human Impact</option>
+      <option value="33">Phase 2 Horizon IT System</option>
+      <option value="34">Phase 3 Operation of Horizon</option>
+      <option value="35">Phase 4 Action against subpostmasters</option>
+    </select>
+  </div>
+  <input type="submit" id="edit-submit-evidence" value="Apply" class="button js-form-submit form-submit">
+  <input type="hidden" name="form_build_id" value="form-Ab12Cd34">
+  <input type="hidden" name="form_id" value="views_exposed_form">
+</form>
+
+<div class="view-content">
+  <div class="evidence-item-wrapper">
+    <h2><a href="/evidence/pol00458421-pol-board-meeting-minutes">POL00458421 - POL Board Meeting Minutes</a></h2>
+    <time datetime="2024-09-26">26 September 2024</time>
+  </div>
+  <div class="evidence-item-wrapper">
+    <h2><a href="/evidence/fuj00121975-horizon-known-error-log">FUJ00121975 - Horizon Known Error Log</a></h2>
+    <time datetime="2024-09-25">25 September 2024</time>
+  </div>
+  <div class="evidence-item-wrapper">
+    <h2><a href="/evidence/witn02850100-david-farry-witness-statement">WITN02850100 - David Farry Witness Statement</a></h2>
+    <time datetime="2024-09-24">24 September 2024</time>
+  </div>
+</div>
+
+<nav class="pager" role="navigation">
+  <ul class="pager__items js-pager__items">
+    <li class="pager__item is-active"><a href="?field_phase_target_id=33&amp;page=0">1</a></li>
+    <li class="pager__item"><a href="?field_phase_target_id=33&amp;page=1">2</a></li>
+    <li class="pager__item pager__item--next">
+      <a href="?field_phase_target_id=33&amp;page=1" title="Go to next page" rel="next">Next page</a>
+    </li>
+  </ul>
+</nav>
+</body>
+</html>

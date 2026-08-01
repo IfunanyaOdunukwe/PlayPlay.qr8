@@ -1,0 +1,38 @@
+# Copy to config.toml and edit. Every value here is the built-in default,
+# so an empty config.toml behaves identically to this file.
+
+[site]
+base_url = "https://www.postofficehorizoninquiry.org.uk"
+listing_path = "/evidence/all-evidence"
+
+# Filters are written with the labels that appear on the page, not query
+# parameter names -- the connector discovers the parameter names at runtime.
+# Run `python -m pohi_connector filters` to print everything available.
+[filters]
+"Phase" = "Phase 2 Horizon IT System"
+# "Evidence type" = "Witness Statement"
+# "Evidence category" = "..."
+# "Witness" = "..."
+# "Search evidence" = "Horizon"
+# "Evidence uploaded since" = "01/01/2020"
+
+[output]
+dir = "output"
+# Derived views built as hardlinks over the content store.
+# Available: "by-format", "by-phase", "by-type".
+views = ["by-format"]
+
+[http]
+# Identify yourself. A contact address is good manners on a public archive
+# and gives the site owner someone to email rather than something to block.
+contact = "please-set-a-contact-address@example.com"
+user_agent = ""     # blank = auto-generated, includes the contact address
+workers = 2         # parallel downloads
+delay_seconds = 1.0 # minimum gap between requests, applied across all workers
+timeout_seconds = 60
+max_retries = 4
+obey_robots = true
+
+[limits]
+max_pages = 500 # safety valve on listing pagination
+max_items = 0   # 0 = no limit

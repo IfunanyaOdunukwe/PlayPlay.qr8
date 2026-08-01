@@ -1,0 +1,13 @@
+# Scraped documents and catalogues never belong in git.
+output/
+config.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# macOS
+.DS_Store
